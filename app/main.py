@@ -9,4 +9,4 @@ def health():
 
 @app.get("/version")
 def version():
-    return {"version": "0.2"}
+    return {"version": "0.3"}
