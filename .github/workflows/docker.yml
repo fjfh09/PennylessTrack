@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Obtener el código
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Configurar Python
         uses: actions/setup-python@v7
@@ -40,7 +40,7 @@ jobs:
 
     steps:
       - name: Obtener el código
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Configurar Docker Buildx
         uses: docker/setup-buildx-action@v3
